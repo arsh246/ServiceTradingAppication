@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/demo")
 public class Controller {
 
-    @GetMapping("/gfg")
+    @GetMapping("/trading")
     public ResponseEntity<String> getAnonymous() {
         return ResponseEntity.ok("Welcome to Trading APP");
     }
